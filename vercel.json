@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "api/checkrole.js", "use": "@vercel/node" },
+    { "src": "auth/discord/callback.js", "use": "@vercel/node" }
+  ],
+  "routes": [
+    { "src": "/api/checkrole", "dest": "api/checkrole.js" },
+    { "src": "/auth/discord/callback", "dest": "auth/discord/callback.js" }
+  ]
+}
